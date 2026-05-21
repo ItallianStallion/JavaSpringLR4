@@ -1,0 +1,8 @@
+# Збірка Maven
+target/
+*.jar
+*.war
+
+# Налаштування IntelliJ IDEA
+.idea/
+*.iml
